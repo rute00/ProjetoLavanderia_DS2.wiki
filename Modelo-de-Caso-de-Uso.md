@@ -2,17 +2,21 @@
 
  **1 caso de uso:** Cadastro de    cliente
 
-**Atores:** Administrador, cliente e sistema lavanderia
+**Atores:** cliente e sistema lavanderia, administrador (funcionário) 
 
-**Descrição:** o administrador registra o cliente no sistema de cadastro da lavanderia, o cliente possui um código de cliente
+**Descrição:** O cliente efetua o cadastro no aplicativo.
+O aplicativo irá receber as informações de cadastro do novo usuário. E passa as informações para o cadastrado do administrador d a lavandeira.
 
 **Fluxo de exceção:** caso o usuário já tenha cadastro, apenas atualizar informações.
 
-**2 Caso de uso**: Agendamento de lavagem
+**2 Caso de uso**: 
+Agendamento de lavagem
 
-**Atores**: Administrador, cliente e sistema lavanderia
+**Atores**: Funcionario, cliente e sistema lavanderia
 
-**Descrição**: Administrador agenda o serviço para o cliente, cliente escolhe o serviço que deseja e a data de entrega e retorno.
+**Descrição**: 
+O cliente agenda o serviço pelo aplicativo, seleciona a data de entrada da solicitação. O sistema informa se existe data disponível, caso disponível, o sistema confirma agendamento. O cliente pode escolher o serviço desejado (lavagem ou viatura). O funcionário recebe os dados de solicitação do aplicativo.
+O sistema gera um código de pedido para o cliente apresentar na entrega do produto.
 
 2. Descrever os casos de uso de forma resumida;
 
