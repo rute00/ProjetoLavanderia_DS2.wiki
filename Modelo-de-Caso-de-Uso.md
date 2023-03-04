@@ -29,7 +29,7 @@ Está no 1.
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-**Caso de Uso - Agendamento de lavagem**
+**Caso de Uso: Agendamento de lavagem**
 
 O cliente acessa o sistema e escolhe os serviços de lavanderia desejados. O sistema informa se existe data disponível, caso disponível, o sistema confirma agendamento e preço. O cliente pode escolher o serviço desejado (lavagem ou pintura). O funcionário recebe os dados de solicitação do aplicativo.
 O sistema gera um código de pedido para o cliente apresentar na entrega do produto. 
