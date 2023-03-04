@@ -1,6 +1,6 @@
 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
 
-**1 caso de uso:** Cadastro de cliente
+ **1 caso de uso:** Cadastro de    cliente
 
 **Atores:** Administrador, cliente e sistema lavanderia
 
