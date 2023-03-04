@@ -16,23 +16,23 @@ Agendamento de lavagem
 
 **Descrição**: 
 O cliente agenda o serviço pelo aplicativo, seleciona a data de entrada da solicitação, entrega e eretorno. 
-
-
-
-
+.
+.
+.
+.
 2. Descrever os casos de uso de forma resumida;
 
 Está no 1.
-
-
-
-
+.
+.
+.
+.
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 O cliente acessa o sistema e escolhe os serviços de lavanderia desejados. O sistema informa se existe data disponível, caso disponível, o sistema confirma agendamento e preço. O cliente pode escolher o serviço desejado (lavagem ou pintura). O funcionário recebe os dados de solicitação do aplicativo.
 O sistema gera um código de pedido para o cliente apresentar na entrega do produto. 
-
-
-
-
+.
+.
+.
+.
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
