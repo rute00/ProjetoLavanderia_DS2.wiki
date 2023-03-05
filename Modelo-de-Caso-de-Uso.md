@@ -12,7 +12,7 @@ O aplicativo irá receber as informações de cadastro do novo usuário. E passa
 **2 Caso de uso**: 
 Agendamento de lavagem
 
-**Atores**: Funcionario, entregador, cliente e sistema lavanderia
+**Atores**: Funcionario, cliente e sistema lavanderia
 
 **Descrição**: 
 O cliente agenda o serviço pelo aplicativo, seleciona a data de entrada da solicitação, entrega e eretorno. 
@@ -32,7 +32,7 @@ Está no 1.
 **Caso de Uso: Agendamento de lavagem**
 
 O cliente acessa o sistema e pode escolher o serviço desejado (lavagem ou pintura). O sistema informa se existe data disponível, caso disponível, o sistema confirma agendamento e preço. O funcionário recebe os dados de solicitação e agendamento. 
-O sistema gera um código de pedido para o cliente apresentar na entrega do produto. Serviço é executado e entregador entrega produto.
+O sistema gera um código de pedido para o cliente apresentar na entrega do produto. 
 
 
 
