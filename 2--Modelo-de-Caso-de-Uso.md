@@ -22,6 +22,12 @@ Sistema de entrega
 **Descrição**: 
 Funcionário informa agendamentos do dia 
 
+**3° Caso de uso**: 
+
+Sistema de Pagamento
+**Atores**: Funcionário e cliente
+**Descrição**: 
+
 --------------------------------------------------------------------------------------------------------------------------------
  
 2. Descrever os casos de uso de forma resumida;
