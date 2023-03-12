@@ -1,8 +1,7 @@
 TELAS
 
-Tela 1 - Login
+Tela 1 - Login Tela 2 - Escolha do serviço
 ![Tela 1 - Login](https://user-images.githubusercontent.com/88807596/224562662-f1d4dece-edd0-4ca3-87a2-2f5030e6f98e.png)
-Tela 2 - Escolha do serviço
 ![Tela 2 - Escolha do serviço](https://user-images.githubusercontent.com/88807596/224562664-3c20056f-3c31-48ea-a430-e2a83acfffb2.png)
 ![Tela 3 - Preenchimento Informações Produto](https://user-images.githubusercontent.com/88807596/224562665-1fd9db4e-d0ba-4852-90e0-b941193db4be.png)
 ![Tela 4 - Preenchimento Informações Lavagem](https://user-images.githubusercontent.com/88807596/224562666-39360340-7664-44a0-83f1-27fc8426fb41.png)
