@@ -2,6 +2,10 @@ TELAS
 
 Tela 1 - Login
 
+Elementos: Campos para entrada de dados e botão entrar/login
+
+Objetivo: Usuário logar para escolher, acompanhar e realizar o pedido do seviço no aplicativo. 
+
 ![Tela 1 - Login](https://user-images.githubusercontent.com/88807596/224562662-f1d4dece-edd0-4ca3-87a2-2f5030e6f98e.png)
 
 Tela 2 - Escolha do serviço
