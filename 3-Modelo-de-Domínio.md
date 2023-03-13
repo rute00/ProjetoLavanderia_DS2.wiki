@@ -1,6 +1,6 @@
 1. Realize a modelagem de domínio para o projeto;
 
-https://drive.google.com/file/d/1IDLGQQ2BLGtkymWyt6vnYcQZTQla3Q3D/view?usp=drivesdk
+https://drive.google.com/file/d/1x0TVLgmubk-HbvxsbHjDlGNwfAy2KNXR/view?usp=drivesdk
 
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 Foi considerado a 3 forma.
