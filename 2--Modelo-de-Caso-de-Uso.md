@@ -46,12 +46,9 @@ O Funcionário recebe os dados do cliente para validação, registro e agendamen
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+ 
 
-**Caso de Uso: Agendamento de lavagem**
-
-O cliente acessa o sistema e pode escolher o serviço desejado (lavagem ou pintura). O sistema informa se existe data disponível, caso disponível, o sistema confirma agendamento e preço. O funcionário recebe os dados de solicitação e agendamento. 
-O sistema gera um código de pedido para o cliente apresentar na entrega do produto. 
-
+https://docs.google.com/file/d/1GdjR6ErcuVcDq5R3wy33o7yAGwuFVlEU/edit?usp=docslist_api&filetype=msexcel
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
