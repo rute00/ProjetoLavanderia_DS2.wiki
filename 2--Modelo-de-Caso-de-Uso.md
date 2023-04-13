@@ -57,5 +57,7 @@ O sistema gera um código de pedido para o cliente apresentar na entrega do prod
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
-![Caso de Uso Projeto DS2](https://user-images.githubusercontent.com/88807596/231638064-9a5ecbe7-e512-4de0-b2a6-6e86fb82c41c.jpeg)
+![Caso de Uso Projeto DS2](https://user-images.githubusercontent.com/88807596/231639245-0613bc6e-fde8-4af7-9062-54369c7497c3.jpeg)
+![Caso de Uso Projeto DS2 - Copia](https://user-images.githubusercontent.com/88807596/231639257-be63fbe2-f48c-42ad-aa0c-7f72d22c98e6.jpeg)
+
 
